@@ -1,13 +1,41 @@
-# Hi, I'm Yana!
-## 💫 About Me:
-Hi, I'm Yana!<br>I'm a Informatics student who loves creating applications!<br>Currently learning: implementing code design patterns and software architecture. Working as a software engineer as intern<br><br>
-
-
-# 💻 Tech Stack:
-![C#](https://img.shields.io/badge/c%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![Laravel](https://img.shields.io/badge/laravel-%23FF2D20.svg?style=for-the-badge&logo=laravel&logoColor=white) ![Vue.js](https://img.shields.io/badge/vue.js-%2335495e.svg?style=for-the-badge&logo=vuedotjs&logoColor=%234FC08D) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Blender](https://img.shields.io/badge/blender-%23F5792A.svg?style=for-the-badge&logo=blender&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Figma](https://img.shields.io/badge/figma-%23F24E1E.svg?style=for-the-badge&logo=figma&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=Y4nzzzz&theme=omni&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Y4nzzzz&theme=omni&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Y4nzzzz&theme=omni&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<p align="center">
+<img src="assets/editorial-header.svg" alt="YOUR NAME — learning, building and growing" width="100%" />
+</p>
+<br />
+<img src="assets/section-1.svg" alt="About" width="100%" />
+Hello, I'm YANA.
+I'm a software development student who enjoys turning ideas into useful digital applications. I care about how software is structured, how it feels to use, and how secure it is.
+Currently exploring the space between frontend development, backend architecture, and UI/UX design and a special interest in cybersecurity.
+<br />
+<img src="assets/section-2.svg" alt="My Works" width="100%" />
+Selected projects
+A collection of things I’m building and projects I’ve completed.
+ImpactFlow
+<img src="assets/status-in-development.svg" alt="In development" width="166" />
+Making the impact of learning and innovation organisations in Brabant easier to explore.
+A platform that brings information together through maps, filtering, and clear visual storytelling. My work includes Vue and Laravel development, improving the application's architecture, and translating requirements into practical features.
+Vue 3 · Laravel · TypeScript · MySQL · Leaflet
+<!-- Copy
+<img src="assets/status-completed.svg" alt="Completed" width="130" />
+One-line project description.
+Describe what you built and what you learned.
+Technology · Technology
+View project
+-->
+<br />
+<img src="assets/section-3.svg" alt="The Toolkit" width="100%" />
+Working with
+Languages
+Laravel · PHP · MySQL · Vue · TypeScript · JavaScript
+Infrastructure
+Git · GitHub · Docker
+<br />
+<img src="assets/section-4.svg" alt="Behind The Code" width="100%" />
+Still learning. Still building.
+<sub>A living contribution calendar with a little surprise. Animated messages are artistic, not activity data. View actual activity · Static version</sub>
+<br />
+<img src="assets/section-5.svg" alt="Say Hello" width="100%" />
+Good work starts with a conversation.
+GitHub   /   Portfolio   /   LinkedIn
+<br />
+<sub>© YANA LUPKER — Never stop creating.</sub>
